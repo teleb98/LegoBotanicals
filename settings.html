@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LEGO Botanical Art - Art Mode Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              amber: {
+                50: '#fffbeb',
+                100: '#fef3c7',
+                200: '#fde68a',
+                300: '#fcd34d',
+              }
+            },
+            fontFamily: {
+              "headline": ["Public Sans", "sans-serif"],
+              "body": ["Public Sans", "sans-serif"],
+              "label": ["Public Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        background-color: black;
+      }
+      .glass-panel {
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(40px);
+        -webkit-backdrop-filter: blur(40px);
+      }
+      .focused-item {
+        box-shadow: 0 0 0 3px rgba(253, 230, 138, 0.8);
+      }
+    </style>
+<script src="tv-nav.js"></script>
+</head>
+<body class="h-screen w-screen font-body text-white overflow-hidden">
+<!-- Background: Live Ambient View of Roses -->
+<div class="fixed inset-0 z-0">
+<img alt="Close-up of elegant deep red and pink roses with soft dew drops in a moody, low-light botanical garden setting" class="w-full h-full object-cover filter brightness-50 blur-[2px]" data-alt="Close-up of elegant deep red and pink roses with soft dew drops in a moody, low-light botanical garden setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc7v6b9ruj7Gq0R0u_iWNfVkSg8w-qrytp_UyibxlsBwDkTDNlqxF2TdqfWDkYrjVsMhjuMd48KEMtJfhOjEmCdSdfkb1BD4nZJHwdLmu_sbzDEJEg9E_YwyCpz7FKq7sAEl0SbFiWbFE66hQFxcMrhip6NvM7F6qeXNhGoAyeKuG4EwapA11JDPtcPK3fLsZk6olYMhl2nY9LBvClydhVZ6KdmKOnAzYjXj13o5w0twWegtqSJdwKemqNiUpP0TzaacYaptYi"/>
+<div tabindex="0" onclick="window.location.href='detail.html'" style="cursor: pointer" class="focusable absolute inset-0 bg-black/20"></div>
+</div>
+<!-- TopNavBar (Shared Component) -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-12 py-6 bg-white/10 dark:bg-black/20 backdrop-blur-xl border-b border-white/10 shadow-2xl">
+<div class="text-2xl font-light tracking-[0.2em] text-white font-serif uppercase">
+            LEGO Botanical Art
+        </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-serif tracking-widest uppercase text-white/70 hover:text-white transition-colors" href="#">Gallery</a>
+<a class="font-serif tracking-widest uppercase text-white/70 hover:text-white transition-colors" href="#">Collections</a>
+<a class="font-serif tracking-widest uppercase text-white/70 hover:text-white transition-colors" href="#">Custom Kits</a>
+<a class="font-serif tracking-widest uppercase text-white/70 hover:text-white transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-white/20 focus:ring-2 focus:ring-amber-200 focus:outline-none transition-all duration-300 ease-out focus:scale-110">
+<span class="material-symbols-outlined text-amber-200" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas (Hidden or blurred under side panel) -->
+<main class="relative z-10 h-full flex items-center justify-start px-24">
+<div class="max-w-2xl space-y-4">
+<h1 class="text-6xl font-extrabold tracking-tighter text-amber-100">Midnight Roses</h1>
+<p class="text-xl text-white/60 font-light">Part of the 2024 Botanical Collection. LEGO Art Series No. 12.</p>
+</div>
+</main>
+<!-- Right Side Settings Panel (The Side Drawer) -->
+<aside class="fixed right-0 top-0 h-full w-[450px] z-[60] glass-panel border-l border-white/10 flex flex-col p-12 animate-in slide-in-from-right duration-500">
+<div class="mt-24 mb-12">
+<h2 class="text-xs font-bold tracking-[0.3em] uppercase text-amber-200 mb-2">Display Settings</h2>
+<h3 class="text-4xl font-extrabold tracking-tight">Art Mode</h3>
+</div>
+<div class="flex-1 space-y-8">
+<!-- Ambient Brightness -->
+<div class="focusable group cursor-pointer p-6 rounded-xl transition-all duration-300 hover:bg-white/5 border border-transparent hover:border-white/10" tabindex="0">
+<div class="flex justify-between items-center mb-4">
+<span class="text-sm font-bold tracking-widest uppercase text-white/50 group-hover:text-white">Ambient Brightness</span>
+<span class="text-amber-200 font-bold">75%</span>
+</div>
+<div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-amber-200 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<!-- Color Sync Mode (FOCUSED STATE) -->
+<div class="focused-item bg-amber-200 text-black p-6 rounded-xl scale-105 transition-all duration-500 shadow-2xl">
+<div class="flex items-center gap-4 mb-3">
+<span class="material-symbols-outlined text-3xl" data-icon="palette">palette</span>
+<span class="text-sm font-extrabold tracking-widest uppercase">Color Sync Mode</span>
+</div>
+<div class="flex gap-4 mt-4">
+<div class="flex-1 bg-black text-white px-4 py-3 rounded-lg text-center font-bold text-sm border-2 border-transparent">
+                        Vibrant
+                    </div>
+<div class="flex-1 bg-white/20 text-black px-4 py-3 rounded-lg text-center font-bold text-sm border-2 border-black/10">
+                        Soft
+                    </div>
+</div>
+<p class="mt-4 text-xs font-medium opacity-70">Vibrant mode optimizes the LEGO color palette for high-contrast indoor lighting.</p>
+</div>
+<!-- Rotation Interval -->
+<div class="focusable group cursor-pointer p-6 rounded-xl transition-all duration-300 hover:bg-white/5 border border-transparent hover:border-white/10" tabindex="0">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white/50 group-hover:text-amber-200" data-icon="history">history</span>
+<span class="text-sm font-bold tracking-widest uppercase text-white/50 group-hover:text-white">Rotation Interval</span>
+</div>
+<span class="text-white font-bold italic">15 mins</span>
+</div>
+</div>
+<!-- Smart Hub Connection Status -->
+<div class="focusable group cursor-pointer p-6 rounded-xl transition-all duration-300 hover:bg-white/5 border border-transparent hover:border-white/10" tabindex="0">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-emerald-400" data-icon="cloud_done" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+<div class="flex flex-col">
+<span class="text-sm font-bold tracking-widest uppercase text-white/50 group-hover:text-white">Smart Hub</span>
+<span class="text-[10px] text-emerald-400 font-bold uppercase tracking-widest">Connected</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-white/30" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Footer Help -->
+<div class="mt-auto pt-8 border-t border-white/10 flex items-center gap-4 opacity-40">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+<span class="text-[10px] uppercase tracking-widest font-bold">Select to modify display characteristics</span>
+</div>
+</aside>
+<!-- BottomNavBar (Shared Component) - Rendered as focusable center dock -->
+<nav class="fixed bottom-10 left-0 right-0 z-50 flex justify-center gap-4">
+<div class="bg-black/30 dark:bg-white/5 backdrop-blur-2xl border border-white/20 rounded-full px-8 py-4 flex gap-4 shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
+<button class="focusable flex flex-col items-center justify-center text-white/60 px-6 py-2 transition-transform duration-500 cubic-bezier(0.34,1.56,0.64,1) hover:scale-110" tabindex="0">
+<span class="material-symbols-outlined mb-1" data-icon="palette">palette</span>
+<span class="font-sans text-xs font-bold tracking-widest uppercase">Art Mode</span>
+</button>
+<button class="focusable flex flex-col items-center justify-center text-white/60 px-6 py-2 transition-transform duration-500 cubic-bezier(0.34,1.56,0.64,1) hover:scale-110" tabindex="0">
+<span class="material-symbols-outlined mb-1" data-icon="zoom_in">zoom_in</span>
+<span class="font-sans text-xs font-bold tracking-widest uppercase">Zoom</span>
+</button>
+<button tabindex="0" onclick="window.location.href='detail.html'" class="focusable flex flex-col items-center justify-center bg-amber-200 text-black rounded-full px-6 py-2 scale-110 transition-transform duration-500 cubic-bezier(0.34,1.56,0.64,1)">
+<span class="material-symbols-outlined mb-1" data-icon="info" style="font-variation-settings: 'FILL' 1;">info</span>
+<span class="font-sans text-xs font-bold tracking-widest uppercase">Details</span>
+</button>
+<button class="focusable flex flex-col items-center justify-center text-white/60 px-6 py-2 transition-transform duration-500 cubic-bezier(0.34,1.56,0.64,1) hover:scale-110" tabindex="0">
+<span class="material-symbols-outlined mb-1" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-sans text-xs font-bold tracking-widest uppercase">Purchase</span>
+</button>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;700;800&amp;family=Jost:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "orchid-pink": "#E85D75",
+                    },
+                    fontFamily: {
+                        "headline": ["Jost", "Public Sans", "sans-serif"],
+                        "body": ["Public Sans", "sans-serif"],
+                        "label": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.glass-panel {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1)
+    }
+.bg-main-overlay {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.8) 100%), url(https://lh3.googleusercontent.com/aida-public/AB6AXuBnvIk5ynArGauqI01RxcT_D1AqmCnk4GCC7igaK2bs8hXDbcLp9lHp1MCu9tovnppMLHpPi_V44blBx6WeH4upwMojC-G8SdigX4fOccihKl3dSnfCXyCeMNW23TvdhG2BAdMO0bwz0F1LfH9SOLX5x5vrmsnZvWd0xiMITOQ17gCPyWtfZW5fuippt7oOxhlMdgFvVUM-sK5U99UhInOQ8EYtmB7yOa7Lc_wyu-hpy3SWp4ffA0PfND7kVYHSAdPddM93FCH6);
+    background-size: cover;
+    background-position: center
+    }</style>
+<script src="tv-nav.js"></script>
+</head>
+<body class="bg-black text-white font-body min-h-screen overflow-hidden">
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-12 py-6 bg-white/10 dark:bg-black/20 backdrop-blur-xl border-b border-white/10 shadow-2xl">
+<div class="text-2xl font-light tracking-[0.2em] text-white font-serif uppercase">LEGO Botanical Art</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-serif tracking-widest uppercase text-white/70 hover:text-white transition-colors" href="#">Gallery</a>
+<a class="font-serif tracking-widest uppercase text-white/70 hover:text-white transition-colors" href="#">Collections</a>
+<a class="font-serif tracking-widest uppercase text-white/70 hover:text-white transition-colors" href="#">Custom Kits</a>
+<a class="font-serif tracking-widest uppercase text-white/70 hover:text-white transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-amber-200 text-3xl Transition-all duration-300 ease-out focus:scale-110 hover:bg-white/20 focus:ring-2 focus:ring-amber-200 focus:outline-none rounded-full p-2">account_circle</button>
+</div>
+</nav>
+<main class="relative h-screen w-full bg-main-overlay flex items-center px-20 pt-20" data-alt="extreme close-up of lego bouquet of roses with soft focus background and cinematic warm lighting highlighting plastic petal textures">
+<div class="grid grid-cols-12 gap-12 w-full max-w-[1600px] mx-auto items-center">
+<section class="col-span-5 flex flex-col gap-8 animate-fade-in">
+<div class="space-y-2">
+<span class="text-amber-200 font-headline tracking-[0.3em] uppercase text-sm">Botanical Collection</span>
+<h1 class="text-7xl font-headline font-light leading-tight">Bouquet of <br/><span class="font-bold">Roses</span></h1>
+<div class="flex items-center gap-4 mt-4">
+<span class="glass-panel px-4 py-1 rounded-full text-xs font-bold tracking-widest uppercase border-white/20">Set 10328</span>
+<span class="text-white/60 text-sm tracking-widest uppercase">822 Pieces</span>
+</div>
+</div>
+<div class="glass-panel p-8 rounded-xl space-y-4">
+<h3 class="font-headline text-xl tracking-wide font-semibold text-amber-100">Art Story</h3>
+<p class="text-white/80 leading-relaxed font-light text-lg">
+                        Capture the timeless elegance of nature with the LEGO® Icons Bouquet of Roses. This meticulously crafted set depicts roses in various stages of bloom—four in full bloom, four blooming, and four in bud—complemented by delicate sprigs of baby's breath.
+                    </p>
+</div>
+<div class="flex items-center gap-6 pt-4">
+<button class="focusable bg-orchid-pink hover:bg-orchid-pink/90 text-white px-10 py-4 rounded-full font-headline font-bold uppercase tracking-widest transition-all duration-300 shadow-[0_0_30px_rgba(232,93,117,0.4)] focus:ring-4 focus:ring-orchid-pink/50 outline-none transform hover:scale-105 active:scale-95" tabindex="0">
+                        Buy Now
+                    </button>
+<button class="focusable glass-panel text-white border border-white/20 px-8 py-4 rounded-full font-headline font-bold uppercase tracking-widest transition-all duration-300 hover:bg-white/10 focus:ring-2 focus:ring-white/50 outline-none" tabindex="0">
+                        Wishlist
+                    </button>
+</div>
+</section>
+<section class="col-span-7 grid grid-cols-2 grid-rows-2 gap-6 h-[600px]">
+<div class="row-span-2 glass-panel rounded-2xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="cinematic close up of deep red lego rose petals with soft studio lighting and dark moody background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsZVXOornz6xraDCsuGBq5wSPDgeQ0pywU4B87JmlK6pM9haSs6FFjzXLAMuT8KL1cEVyVctMtfvuUz8xO_tV9fkLFHhzR4T35aOI31u05ewmwT_J70FRu0p8nwdEZa-IVChMDATDglqydKaSPtL7cBlApsSfpc9wPXucl735wutJUtWGmthhHRWTf3TD58Hl2rqEmWcXWw5h6f4XfZ_lzOPvh1EZ3oyDZwSSuSFuTeneDTgNUHStjnSFxyQkxx8-wAwbC5QuQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-xs tracking-[0.2em] uppercase font-bold">Full Bloom Detail</p>
+</div>
+</div>
+<div class="glass-panel rounded-2xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="macro shot of lego baby's breath flowers with white small buds and green stems in soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX_P4aHb7HI9uu5K9V2LQrXnL5NyL5nrQHQRvm7whz2pHjZilBNuDRZbPThpn-2zB-G08L-bPOA3LkkUn5JHxT3iXf6nx8WPgQrrr85XRA-01w4g3GUz4QoItkSE7fOSOeRll0PcMdG_dPQ2gp0NSFZha4YIE2Bd067TI82xBIXmP1488Tkw5MZr023beZzLvjMQSwy6DWqdEWO_5z2fzpV_c1m57Iyrl7wAUbW-KHsB61KdjLdyUm0cvqCH4azSbbMe60hQ_7"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-xs tracking-[0.2em] uppercase font-bold">Nature's Accent</p>
+</div>
+</div>
+<div class="glass-panel rounded-2xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="multiple lego roses in a vase with elegant lighting creating long shadows on a textured surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG_gSHnMiuhfFCDYa5blRjfzIVNeRTGP-KOlLYFn8wmW9kikGh7fPNT6QNEyeu36QDu7e7VFCBQLEtcdePBLQdE_YCFs74xrLk4dHxXlhx4cka9ZfSr6qXV-l728G4CymQfMjMM7soH04qyTBuPcKCTo8pIwl_q54R5ZkStnPUOLlTwx0xoiPvqMPV8yqNTSkKcuLFZ4dQW9FqYcW00P_RYVQ8Ksua9ays1k8IjV2kS7X9i-C5bOQnO4L4kL7Jsz2ygid0QpE3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-xs tracking-[0.2em] uppercase font-bold">Composition View</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="fixed bottom-10 left-0 right-0 z-50 flex justify-center gap-4">
+<div class="bg-black/30 dark:bg-white/5 backdrop-blur-2xl docked w-max mx-auto rounded-full px-8 py-4 border border-white/20 shadow-[0_20px_50px_rgba(0,0,0,0.5)] flex gap-4">
+<button tabindex="0" onclick="window.location.href='settings.html'" class="focusable flex flex-col items-center justify-center text-white/60 px-6 py-2 focus:bg-white/20 focus:text-white D-pad focus:scale-110 transition-transform duration-500 cubic-bezier(0.34,1.56,0.64,1)">
+<span class="material-symbols-outlined mb-1">palette</span>
+<span class="font-sans text-xs font-bold tracking-widest uppercase">Art Mode</span>
+</button>
+<button class="focusable flex flex-col items-center justify-center text-white/60 px-6 py-2 focus:bg-white/20 focus:text-white D-pad focus:scale-110 transition-transform duration-500 cubic-bezier(0.34,1.56,0.64,1)" tabindex="0">
+<span class="material-symbols-outlined mb-1">zoom_in</span>
+<span class="font-sans text-xs font-bold tracking-widest uppercase">Zoom</span>
+</button>
+<button class="focusable flex flex-col items-center justify-center bg-amber-200 text-black rounded-full px-6 py-2 scale-110 D-pad transition-transform duration-500 cubic-bezier(0.34,1.56,0.64,1)" tabindex="0">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">info</span>
+<span class="font-sans text-xs font-bold tracking-widest uppercase">Details</span>
+</button>
+<button class="focusable flex flex-col items-center justify-center text-white/60 px-6 py-2 focus:bg-white/20 focus:text-white D-pad focus:scale-110 transition-transform duration-500 cubic-bezier(0.34,1.56,0.64,1)" tabindex="0">
+<span class="material-symbols-outlined mb-1">shopping_bag</span>
+<span class="font-sans text-xs font-bold tracking-widest uppercase">Purchase</span>
+</button>
+</div>
+</footer>
+</body></html>

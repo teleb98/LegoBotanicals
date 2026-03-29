@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        rose: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            200: '#fecdd3',
+                            300: '#fda4af',
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                            600: '#e11d48',
+                            700: '#be123c',
+                            800: '#9f1239',
+                            900: '#881337',
+                        }
+                    },
+                    fontFamily: {
+                        "headline": ["Public Sans"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        body {
+            cursor: none; /* Emulating TV interface where focus handles navigation */
+            overflow: hidden;
+            width: 1920px;
+            height: 1080px;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .glowing-focus {
+            box-shadow: 0 0 20px 2px rgba(232, 93, 117, 0.6);
+        }
+    </style>
+<script src="tv-nav.js"></script>
+</head>
+<body class="bg-black font-body text-white">
+<!-- Top Navigation Bar (Shared Component Strategy) -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center w-full px-12 py-6 bg-white/10 dark:bg-black/20 backdrop-blur-xl border-b border-white/20 dark:border-white/10 shadow-2xl">
+<div class="text-2xl font-black text-rose-700 dark:text-rose-500 uppercase font-sans tracking-tight">
+            LEGO Botanical Art Store
+        </div>
+<nav class="flex space-x-12">
+<a class="text-rose-600 dark:text-rose-400 border-b-2 border-rose-600 dark:border-rose-400 pb-1 font-sans tracking-tight" href="#">Gallery</a>
+<a class="text-slate-300 dark:text-slate-400 font-sans tracking-tight hover:bg-white/20 transition-all duration-300" href="#">Collections</a>
+<a class="text-slate-300 dark:text-slate-400 font-sans tracking-tight hover:bg-white/20 transition-all duration-300" href="#">New Arrivals</a>
+</nav>
+<div class="flex items-center space-x-8">
+<div class="material-symbols-outlined text-slate-300" data-icon="shopping_cart">shopping_cart</div>
+<div class="material-symbols-outlined text-slate-300" data-icon="account_circle">account_circle</div>
+</div>
+</header>
+<!-- Main Entry Hero Section -->
+<main class="relative w-full h-screen overflow-hidden">
+<!-- Full-bleed Hero Background -->
+<div class="absolute inset-0">
+<img class="w-full h-full object-cover" data-alt="Cinematic close-up of LEGO Bouquet of Roses 10328 set with elegant studio lighting, deep shadows, and vibrant red petals against a dark moody background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHnpzE8V3MiQZTiFwzv42b3wQmb4VbGbRpxK2yV6GxMLxm_OaltUjfa9lMloLwTUuwtpN0kryoTiZ_KsMatGWhJBZiEywg8M274EbI4T1d62JjElOgbiHD-_Gn2WE0JvGTnM_W42diXlCyXhtzuFDJDrB1Yq8Ah9RVTJaruW6xuPB4DN49fsFJ8qOE-xyqiUKwDLK4DH5OBBvmkSY0rt7SCOSnh2cwD_2xH611xWZ0lmYnahl1SsvLjzELpqsLJWtc6rLBxYd8"/>
+<!-- Dramatic Overlay Gradients for TV readability -->
+<div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+</div>
+<!-- Hero Content Area -->
+<div class="relative z-10 h-full flex flex-col justify-center px-24 pt-20">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 mb-6 rounded-full bg-rose-600/30 border border-rose-500/50 text-rose-300 text-sm font-bold tracking-widest uppercase">
+                    Featured Collection
+                </span>
+<h1 class="text-8xl font-black text-white leading-tight mb-4 tracking-tighter">
+                    LEGO® Bouquet <br/>of Roses <span class="text-rose-500">(10328)</span>
+</h1>
+<p class="text-2xl text-slate-300 mb-12 max-w-xl font-light leading-relaxed">
+                    Capture the essence of timeless romance with this stunning botanical build. A masterpiece of design for your digital gallery.
+                </p>
+<!-- Primary Action Button with Glowing Pink Focus -->
+<button tabindex="0" onclick="window.location.href='detail.html'" class="focusable group relative px-10 py-5 bg-white text-black font-black text-xl rounded-lg flex items-center space-x-4 transition-all duration-300 scale-110 glowing-focus border-4 border-[#E85D75]">
+<span>View Details</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Glassmorphic Bottom Carousel -->
+<div class="absolute bottom-0 left-0 right-0 z-20 px-12 pb-16">
+<div class="flex items-end justify-between mb-6">
+<h2 class="text-2xl font-bold text-white tracking-tight">Explore the Botanical Collection</h2>
+<div class="flex space-x-4">
+<button class="focusable w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10" tabindex="0">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="focusable w-12 h-12 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10" tabindex="0">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Carousel Grid -->
+<div class="grid grid-cols-5 gap-6">
+<!-- Set Card 1 -->
+<div class="glass-panel group p-4 rounded-xl border border-white/10 transition-all duration-300 hover:scale-105">
+<div class="aspect-[4/3] overflow-hidden rounded-lg mb-4">
+<img class="w-full h-full object-cover" data-alt="LEGO Wildflower Bouquet 10313 featuring colorful vibrant blossoms in a studio setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnlq3TKmLJicZU1E5WGM9ONj7aqASG-kKbQRHIiWAlOh-ECl7D40bbDXULXwwyFlDmtouqpEpeYfYRIa1JSU6yC4XR5Yy1-IO3UTFNc9Hqb8uIo62vbHWAvjCDQXWSIEuKRuWdVTl0zhAwxJgTHv4zAfzzOlGi_Ek6O75dF5eMwHK-Hq_dlJod3mBl8kEmcj02VTusd0WLOyT9NHM_LkBYJGlWRMts7ElfcttJ57DgJyhTo92y7fyI0Kb_Kzep-G95xUQYm5AP"/>
+</div>
+<div class="text-white font-bold text-lg mb-1">Wildflower Bouquet</div>
+<div class="text-slate-400 text-sm">Set 10313</div>
+</div>
+<!-- Set Card 2 -->
+<div class="glass-panel group p-4 rounded-xl border border-white/10 transition-all duration-300 hover:scale-105">
+<div class="aspect-[4/3] overflow-hidden rounded-lg mb-4">
+<img class="w-full h-full object-cover" data-alt="LEGO Orchid 10311 build with realistic white and pink petals and a blue pot, elegant botanical photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbrCnJJc8385zo5SEIKov0IL2KQfBI9PAFu2a75nNcwmzXvSesfnHDlwV6M7Ws5M-en9ba2aP5Bx9RDoZClN76-g14rD1LsJ_1sbtTfKItSs9P201dC-kEYmqoYUAEEHEtwB_P-Ld_5FB0mo-c4kAmyY9cLMadAAN_otfa_zOhRpe0lid7BDfWXM3g8zjwTYVR6zmyuJ7k1YfF-XebzE2AtFdN-fb5IPTO39vtLUoke77-Xvk6fbgFMe_bwGL22wLgNWlv6P-M"/>
+</div>
+<div class="text-white font-bold text-lg mb-1">Orchid</div>
+<div class="text-slate-400 text-sm">Set 10311</div>
+</div>
+<!-- Set Card 3 -->
+<div class="glass-panel group p-4 rounded-xl border border-white/10 transition-all duration-300 hover:scale-105">
+<div class="aspect-[4/3] overflow-hidden rounded-lg mb-4">
+<img class="w-full h-full object-cover" data-alt="LEGO Succulents 10309 set with multiple small variety of green desert plants in black pots" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTPLwq84-rKP1l79IpprNL2tM3OWrer3k3IjG8JPkHXv5IG40Ml0Jb9Y_phlHUwyorJhGh-bx_eQ_kcdkndtpmrRBfY0FhOKiqkqB9vhWe4BGPJUrwsX8IHPaf0daU6_PhwEkQOZINl6j0aWht3L7KayYtj3VuWinlRZuNTVkbw32xAHZcqWlfh9JVfHESOiav4dMnwH_6VjSeJQ_QUdqLgDLa7tCw91-SqNzoa7nv6ILqzMFPu1MSQs-mR5T9JHdtvurhnazW"/>
+</div>
+<div class="text-white font-bold text-lg mb-1">Succulents</div>
+<div class="text-slate-400 text-sm">Set 10309</div>
+</div>
+<!-- Set Card 4 -->
+<div class="glass-panel group p-4 rounded-xl border border-white/10 transition-all duration-300 hover:scale-105">
+<div class="aspect-[4/3] overflow-hidden rounded-lg mb-4">
+<img class="w-full h-full object-cover" data-alt="LEGO Tiny Plants 10329 set featuring diverse small potted plants including a Venus flytrap" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfRfH53PiJgyejtPjJr3Wp-E8XJXBGQm5fOEMlw0LFvN4VI8sTF105_XDzLtowjKZRoZgxIzjGtCV1ysF_BmmP4Ea249XH1fmxMSker_If-JqAs7e0qYPVPErncb-uolcF91RXatqMGyZiYmJ3ZuWqCdIw8NrfdC16z7CYU4J1SYj_l2pUG2UgHU_wm5CLaulPzb8ET2BZXDuCMF7b3P4kdyPIh8uecYSIklK-TuCrniHFmNGIqUXdfUhug8uiJkSDb9CWPGEK"/>
+</div>
+<div class="text-white font-bold text-lg mb-1">Tiny Plants</div>
+<div class="text-slate-400 text-sm">Set 10329</div>
+</div>
+<!-- Set Card 5 -->
+<div class="glass-panel group p-4 rounded-xl border border-white/10 transition-all duration-300 hover:scale-105">
+<div class="aspect-[4/3] overflow-hidden rounded-lg mb-4">
+<img class="w-full h-full object-cover" data-alt="LEGO Dried Flower Centerpiece 10314 with warm autumnal colors and intricate botanical details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCD6NllDgToH08FVQIp7KxUax8wO0xR6GQzXKbQilX8G-k3DAGRYpEMmGx7DC7qgdblkHif3f7uqirpymdgJqVAmsDHti7cqhd0sHeT07gCqGGOcA2jL1ftS-RrLhzUfwLSzOhZCCWsOSzm3PmxxAh6MVhrlK7jLSywzR7AEKNcm1wabcuqpU95QJyPBbXq7e5uk9swTxVnHkXkY2poXpU0jjExoM6DxbE-uMsqYU-gN63nRH-jnUNR_IJC30GL9g_HcTiiHGJn"/>
+</div>
+<div class="text-white font-bold text-lg mb-1">Dried Flower Centerpiece</div>
+<div class="text-slate-400 text-sm">Set 10314</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Side Navigation (Shared Component Strategy) -->
+<aside class="fixed left-0 top-0 h-full w-24 hover:w-64 transition-all duration-500 z-50 flex flex-col items-center py-8 bg-white/5 dark:bg-black/40 backdrop-blur-2xl border-r border-white/10 shadow-inner group/side">
+<div class="mb-12 flex flex-col items-center group-hover/side:items-start group-hover/side:px-8 w-full">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-rose-500 mb-2">
+<img class="w-full h-full object-cover" data-alt="Luxury user profile avatar of a gold member LEGO collector" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr9j2PIYgGPIVq_V250QgHbq_PsicHStZIXKsXzwYc4AMz4RWylp9btMf4nyxZKPau8BfjTLyL3xwJCNEMAT1Mszosa3PBTrptC_NkKweY-O7smZCw6Ng3Kd_b8PADtkShf5jGBiMoXBd_q68vdebe_BCWCz5zu0NlaIGupz6J7XnQKxlAHhoTzlPDorl7mckk9rYNQGNOdmgIzrjAjwFJfh6xn2k9D2hR4gNQ28TFfl2N64WQsLEy_BkiSmZ46EF0s9iUAcbO"/>
+</div>
+<div class="hidden group-hover/side:block overflow-hidden whitespace-nowrap">
+<div class="text-white font-bold text-sm">LEGO Collector</div>
+<div class="text-rose-500 text-[10px] font-bold uppercase tracking-widest">Gold Member</div>
+</div>
+</div>
+<nav class="flex-1 w-full space-y-4">
+<!-- Active Tab: Botanicals -->
+<div class="focusable flex items-center w-full px-6 py-4 bg-rose-600/20 text-rose-500 border-l-4 border-rose-500 transition-all cursor-pointer" tabindex="0">
+<span class="material-symbols-outlined" data-icon="local_florist">local_florist</span>
+<span class="ml-6 hidden group-hover/side:block font-sans font-medium">Botanicals</span>
+</div>
+<div class="focusable flex items-center w-full px-6 py-4 text-slate-400 opacity-60 hover:bg-white/10 transition-all cursor-pointer" tabindex="0">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="ml-6 hidden group-hover/side:block font-sans font-medium">Home</span>
+</div>
+<div class="focusable flex items-center w-full px-6 py-4 text-slate-400 opacity-60 hover:bg-white/10 transition-all cursor-pointer" tabindex="0">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+<span class="ml-6 hidden group-hover/side:block font-sans font-medium">Art Sets</span>
+</div>
+<div class="focusable flex items-center w-full px-6 py-4 text-slate-400 opacity-60 hover:bg-white/10 transition-all cursor-pointer" tabindex="0">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="ml-6 hidden group-hover/side:block font-sans font-medium">My Gallery</span>
+</div>
+</nav>
+<div class="focusable w-full px-6 py-4 text-slate-400 opacity-60 hover:bg-white/10 transition-all cursor-pointer mt-auto" tabindex="0">
+<div class="flex items-center">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="ml-6 hidden group-hover/side:block font-sans font-medium">Settings</span>
+</div>
+</div>
+</aside>
+</body></html>

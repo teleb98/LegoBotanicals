@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    aspectRatio: {
+                        '16/9': '16 / 9',
+                    },
+                    colors: {},
+                    fontFamily: {
+                        "headline": ["Public Sans"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #000;
+            color: white;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100vw;
+        }
+        /* Lock to 16:9 Aspect Ratio Container */
+        .tv-container {
+            width: 100vw;
+            height: 56.25vw; /* 16:9 ratio */
+            max-height: 100vh;
+            max-width: 177.78vh; /* 16:9 ratio */
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            background: #000;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+            font-size: 2rem;
+        }
+        .nav-icon-active {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<script src="tv-nav.js"></script>
+</head>
+<body class="font-body selection:bg-white/30">
+<!-- 16:9 Aspect Ratio Wrapper -->
+<div class="tv-container">
+<!-- Background Layer -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 blur-3xl" data-alt="Soft focused blurred background showing artistic textures and warm ambient lighting suitable for a premium gallery display" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXsnh2mbN17rM4fl0-pbrH_V0SohKeIgz4zeM6gR9fIBze2fVT_GVN7r3ch3QK9XWQ85DLLIpqL75VsgoxyCZqVWDnp3Hpb_MtsZq2X-t46a_y6MlApjkh_x8ahwugHiQ3qpCjtnsgV1BiouR-LN7WJ9__-1W3t5qBr_Ln5dp3PVb-kG1UrGYVnKmBrc-DKCA5i_VjJIH-QsS-gNAy0VgXfHydkcrxYVE1y_kzg8SRp4Mna4HUprQAiumcPbGqa3ni5_4b6HCN"/>
+<div class="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent"></div>
+</div>
+<!-- SideNavBar -->
+<nav class="relative h-full z-50 flex flex-col items-center bg-white/10 backdrop-blur-3xl w-[100px] py-10 border-r border-white/10 shadow-2xl">
+<div class="mb-16">
+<div class="w-14 h-14 rounded-full bg-gradient-to-tr from-gray-400 to-white p-0.5">
+<img alt="User profile" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUXkFTei-3gUCjOgbmQQf7CjTPr-O7FKmU8x_nHlJnoJw7tsmik23-HrbkfDS0OUMcQr25w-xnDJ3JOtFE2lykKfDsMSAzEHQrNJTUIoYMbLoCs7zt_tJyQU99n1HMewK7GHqHGBIfzn_NLB0xVIulKf18ZlBNykbowR28oaRQNOzo--9boMKaJbCZtgAW-h9W3oYynj0qYR5ZSXVs_ltk8Otol5R6pjkP71N8WVhBwAgpf0P5QDJheTiOFMIsigQgcRZJgrMI"/>
+</div>
+</div>
+<div class="flex flex-col gap-10 flex-1">
+<!-- Home (Active) -->
+<button class="focusable bg-white/20 text-white rounded-2xl p-4 shadow-[0_0_20px_rgba(255,255,255,0.3)] scale-110 transition-transform focus:ring-4 focus:ring-white/50 focus:outline-none" tabindex="0">
+<span class="material-symbols-outlined nav-icon-active">home</span>
+</button>
+<button class="focusable text-white/50 p-4 hover:text-white transition-colors hover:bg-white/10 rounded-2xl" tabindex="0">
+<span class="material-symbols-outlined">palette</span>
+</button>
+<button class="focusable text-white/50 p-4 hover:text-white transition-colors hover:bg-white/10 rounded-2xl" tabindex="0">
+<span class="material-symbols-outlined">sports_esports</span>
+</button>
+<button class="focusable text-white/50 p-4 hover:text-white transition-colors hover:bg-white/10 rounded-2xl" tabindex="0">
+<span class="material-symbols-outlined">movie</span>
+</button>
+</div>
+<button class="focusable text-white/50 p-4 hover:text-white transition-colors hover:bg-white/10 rounded-2xl mb-4" tabindex="0">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 relative z-10 flex flex-col overflow-hidden">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center w-full px-16 h-28 bg-transparent">
+<div class="flex items-center gap-16">
+<span class="text-3xl font-bold text-white tracking-tight">Art Store</span>
+<nav class="flex gap-12 text-lg font-semibold uppercase tracking-[0.2em]">
+<a class="text-white border-b-4 border-white pb-3 transition-colors" href="#">Find Art for your Frame</a>
+<a class="text-white/50 hover:text-white pb-3 transition-colors" href="#">MoMA</a>
+<a class="text-white/50 hover:text-white pb-3 transition-colors" href="#">Samsung Art Store</a>
+<a class="text-white/50 hover:text-white pb-3 transition-colors" href="#">Botanical Collection</a>
+</nav>
+</div>
+<div class="flex items-center gap-10">
+<button class="hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<!-- Hero Section / Featured Content -->
+<section class="flex-1 px-16 pb-12 flex flex-col justify-center">
+<div class="mb-6">
+<span class="text-white/50 text-2xl font-medium tracking-wide">Botanical Collection</span>
+</div>
+<!-- Grid Layout (Fixed heights for TV viewing) -->
+<div class="grid grid-cols-12 gap-8 h-[65%] min-h-[540px]">
+<!-- Main Featured Tile (LEGO Botanical Collection) -->
+<div tabindex="0" onclick="window.location.href='grid.html'" style="cursor: pointer" class="focusable col-span-8 group relative overflow-hidden rounded-3xl bg-neutral-900 shadow-2xl transition-all duration-500 ring-[6px] ring-white p-8 bg-neutral-800 flex items-center justify-center">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 rounded-2xl" data-alt="A beautiful LEGO Botanical Collection Bouquet of Roses set against a dark, elegant background with professional studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKr5EvWMBrovP7r0h-SwyhsPbUiJVNxKww67O1jpEWOQtIGXNAztkEdFKTaMEBWZGHjL1K2u_fGrzuwwdTDHCGckeEVV7qa16Q2LoQtYwhUlzYpuDNyj8fZ-K5A4STVQ63N0-r4EsTvY5scbWSu2GGbbXnGwYvIiP2WRYIsMMgpvtFy6XJ5yGayMDlcwcy5N0-osBB_BTike9XSTaXE8RZYxtT8DQ2XyTUkk4KefbNE9ixJCPLz5qQsRjW_Kj5hldSYlofEg-V"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-12 left-12">
+<h2 class="text-5xl font-bold tracking-tight">Botanical Collection</h2>
+<p class="text-white/70 mt-3 text-2xl">Bouquet of Roses (10328)</p>
+</div>
+</div>
+<!-- Secondary Tiles Column -->
+<div class="col-span-4 flex flex-col gap-8">
+<!-- MoMA Tile -->
+<div class="flex-1 group relative overflow-hidden rounded-3xl bg-neutral-900 shadow-xl transition-all duration-500 hover:ring-4 hover:ring-white/50">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Abstract modern art piece from the Museum of Modern Art collection featuring bold colorful brushstrokes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAssOwWT4mTtUPgIvrlecRA1vN-dQO7A21uDVNrPlFtqZgM4xMWgMz_77a7KuTqBgW9JnTaLmjrGq-z_vu22A_mBQFdJ_sGmeBx6eipSeuxMmibRZ1otnJ88jOJjx1IgDcD4xAZlK_aZZd4AbD9a92WXVng6oNgzblKPo0ZW9A49uXqwU0Sm4iJl_xaet0efdznvFal7kW60nopPhW16NuGxu2QtjNqd16F2kBNtPbJDbt0owKZR10VGd7M8j0Clxi13q4isw0f"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-8 left-10">
+<span class="text-sm font-bold uppercase tracking-[0.2em] text-white/60">Botanical collection</span>
+<h3 class="text-3xl font-bold mt-1">Modern Classics</h3>
+</div>
+</div>
+<!-- Other Category Tile -->
+<div class="flex-1 group relative overflow-hidden rounded-3xl bg-neutral-900 shadow-xl transition-all duration-500 hover:ring-4 hover:ring-white/50">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Classic library setting with books and vintage decor representing a traditional art style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChbHjA3AK3zaWiL69jcDMW0T-3NFvga0Jo5gZO7r4BrV4XsVjFOXlTQL5Szj1iRwDoqQwCVolCdPwI4TSr-P6YaeerBTep_QDbw1fTaqR3bKww9HwLMtQPXzFezUJervPft27ewyONWxi9K_BNHvst2f2DltIQ3G5khHTxUqu4Q6YirDtpsLw_O0uakQ_W1Oqc6eTCenl8Fnn__D6CGLT39zeQnwB8lsAnOHC2QW5d-nN2teKgQrf6cMOFYUJnD94LcqFMjo_U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+<div class="absolute bottom-8 left-10">
+<span class="text-sm font-bold uppercase tracking-[0.2em] text-white/60">Curated</span>
+<h3 class="text-3xl font-bold mt-1">The Old Masters</h3>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Indicator -->
+<div class="mt-12 flex items-center gap-6">
+<div class="flex gap-3">
+<div class="w-16 h-2 bg-white rounded-full"></div>
+<div class="w-3 h-2 bg-white/20 rounded-full"></div>
+<div class="w-3 h-2 bg-white/20 rounded-full"></div>
+<div class="w-3 h-2 bg-white/20 rounded-full"></div>
+</div>
+<span class="text-sm font-bold tracking-[0.3em] text-white/40 uppercase ml-6">Scroll to discover more collections</span>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Hint (Scaled for TV) -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex items-center gap-8 bg-black/60 backdrop-blur-xl px-8 py-4 rounded-full border border-white/10 opacity-0 transition-opacity hover:opacity-100 pointer-events-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-2xl">keyboard_arrow_left</span>
+<span class="text-sm font-bold uppercase tracking-widest">Back</span>
+</div>
+<div class="w-px h-6 bg-white/20"></div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-2xl">touch_app</span>
+<span class="text-sm font-bold uppercase tracking-widest">Select</span>
+</div>
+</div>
+</div>
+</body></html>
